@@ -52,6 +52,7 @@ Os resultados serão gerados em:
 Resultados completos em:
 `/results/load-test/`
 
+<img width="1907" height="1064" alt="image" src="https://github.com/user-attachments/assets/b0b9e3b3-e2f8-4a78-bb4f-f0b68f7f7321" />
 
 ---
 
@@ -69,6 +70,8 @@ Start RPS	End RPS	Duration (seconds)	Descrição
 
 Resultados completos em:
 `/results/spike-test/`
+
+<img width="1727" height="1927" alt="spike_report" src="https://github.com/user-attachments/assets/74e5503c-954f-4cea-be48-2cf54d56a7fe" />
 
 ---
 
